@@ -85,17 +85,6 @@ Talks: *Building AI Applications with Spring AI and RAG* (JavaConnectKE) · *Jen
 
 ---
 
-## GitHub Stats
-
-<div align="center">
-
-![Dancan254's GitHub stats](https://github-readme-stats.vercel.app/api?username=Dancan254&show_icons=true&hide_border=true&title_color=f0196a&icon_color=f0196a&text_color=c9d1d9&bg_color=0d1117)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Dancan254&layout=compact&hide_border=true&title_color=f0196a&text_color=c9d1d9&bg_color=0d1117)
-
-</div>
-
----
-
 <div align="center">
 
 **Learn Today. Teach Tomorrow.**
