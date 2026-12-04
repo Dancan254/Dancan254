@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-labelledby="title desc">
+  <title id="title">Ian Dancan Mongare — Build. Explain. Connect.</title>
+  <desc id="desc">Warm editorial banner presenting Dancan as a developer advocate and AI engineer focused on Java, fintech, and developer community.</desc>
+  <defs>
+    <clipPath id="frame">
+      <rect width="1200" height="400" rx="22"/>
+    </clipPath>
+  </defs>
+  <style>
+    .sans { font-family: Inter, "Segoe UI", Arial, Helvetica, sans-serif; }
+    .mono { font-family: "JetBrains Mono", "SFMono-Regular", Consolas, "Liberation Mono", monospace; }
+    .small { font-size: 12px; font-weight: 600; letter-spacing: 1.8px; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="400" fill="#F5F1E8"/>
+    <rect x="790" y="70" width="410" height="270" fill="#EFEADF"/>
+    <path d="M 0 68 H 1200 M 770 68 V 400 M 0 336 H 1200" fill="none" stroke="#D8D2C4"/>
+
+    <rect x="48" y="26" width="22" height="22" rx="4" fill="#E76F51"/>
+    <text class="mono" x="59" y="42" text-anchor="middle" font-size="12" font-weight="700" fill="#F5F1E8">D</text>
+    <text class="mono small" x="86" y="43" fill="#151713">IAN DANCAN MONGARE</text>
+    <text class="mono small" x="1152" y="43" text-anchor="end" fill="#62675F">NAIROBI / KENYA</text>
+
+    <text class="sans" x="50" y="150" font-size="66" font-weight="700" fill="#151713">BUILD. EXPLAIN.</text>
+    <text class="sans" x="50" y="230" font-size="82" font-weight="700" fill="#E76F51">CONNECT.</text>
+    <text class="sans" x="54" y="283" font-size="22" font-weight="600" fill="#151713">Developer Advocate × AI Engineer</text>
+    <text class="mono" x="54" y="316" font-size="14" fill="#62675F">Java · AI · Fintech · Distributed Systems</text>
+
+    <text class="mono small" x="812" y="102" fill="#62675F">MY CORNER OF TECH</text>
+
+    <rect x="812" y="126" width="8" height="28" rx="4" fill="#E76F51"/>
+    <text class="mono" x="838" y="145" font-size="12" fill="#8A8D84">01</text>
+    <text class="sans" x="880" y="146" font-size="19" font-weight="700" fill="#151713">JAVA + SPRING</text>
+
+    <rect x="812" y="182" width="8" height="28" rx="4" fill="#635BFF"/>
+    <text class="mono" x="838" y="201" font-size="12" fill="#8A8D84">02</text>
+    <text class="sans" x="880" y="202" font-size="19" font-weight="700" fill="#151713">APPLIED AI</text>
+
+    <rect x="812" y="238" width="8" height="28" rx="4" fill="#1F8A70"/>
+    <text class="mono" x="838" y="257" font-size="12" fill="#8A8D84">03</text>
+    <text class="sans" x="880" y="258" font-size="19" font-weight="700" fill="#151713">FINTECH</text>
+
+    <rect x="812" y="294" width="8" height="28" rx="4" fill="#2D6CDF"/>
+    <text class="mono" x="838" y="313" font-size="12" fill="#8A8D84">04</text>
+    <text class="sans" x="880" y="314" font-size="19" font-weight="700" fill="#151713">COMMUNITY</text>
+
+    <text class="mono small" x="52" y="374" fill="#151713">CODE / CONTENT / COMMUNITY</text>
+    <text class="mono" x="1152" y="374" text-anchor="end" font-size="12" fill="#62675F">LEARN TODAY. TEACH TOMORROW.</text>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="399" rx="22" fill="none" stroke="#C9C2B4"/>
+</svg>
