@@ -14,6 +14,8 @@
 
 I’m Dancan, an engineer and developer advocate in Nairobi, Kenya. I build production-minded systems and share the lessons through talks, videos, writing, workshops, and open source.
 
+**Currently building [ProofCommit](https://proofcommit.com) — backend engineering for critical Java, Spring, distributed systems, and production AI.**
+
 ---
 
 ## What I care about
