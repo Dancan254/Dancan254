@@ -1,76 +1,63 @@
-<div align="center">
-  <img src="./assets/advocate-banner.svg" width="100%" alt="Ian Dancan Mongare — Developer Advocate and AI Engineer. Java, distributed systems, AI, fintech, and community." />
+<img src="./assets/banner.png" width="100%" alt="I build it. Then I teach it. Ian Dancan, backend engineer in Nairobi, Kenya. Java, fintech and applied AI." />
 
-  <br />
+<p align="center">
+  <a href="https://www.youtube.com/@your_javaguy">YouTube</a> ·
+  <a href="https://www.linkedin.com/in/ian-dancan">LinkedIn</a> ·
+  <a href="https://x.com/your_javaguy">X</a> ·
+  <a href="https://yourjavaguy.substack.com">Substack</a> ·
+  <a href="https://yourjavaguy.me">yourjavaguy.me</a>
+</p>
 
-  <a href="https://www.youtube.com/@your_javaguy">Watch</a> ·
-  <a href="https://yourjavaguy.substack.com">Read</a> ·
-  <a href="https://yourjavaguy.me">Explore</a> ·
-  <a href="https://linkedin.com/in/ian-dancan-8a3721251">Connect</a> ·
-  <a href="mailto:dancanian25@gmail.com">Invite me to speak</a>
-</div>
+I'm Ian Dancan, a backend engineer in Nairobi. I build with Java and Spring Boot, put it online, then teach what I learned. I've been teaching Java since 2023.
 
 > **Java is home base. Applied AI is the frontier. Fintech keeps me curious. Community is the multiplier.**
 
-I’m Dancan, an engineer and developer advocate in Nairobi, Kenya. I build production-minded systems and share the lessons through talks, videos, writing, workshops, and open source.
+## Try these now
 
-**Currently building [ProofCommit](https://proofcommit.com) — backend engineering for critical Java, Spring, distributed systems, and production AI.**
+<a href="https://kazi.yourjavaguy.me"><img src="./assets/kazi.png" width="100%" alt="Kazi: ten job sources, one search. Live at kazi.yourjavaguy.me" /></a>
 
----
-
-## What I care about
+**[Kazi](https://kazi.yourjavaguy.me)** collects open roles from ten sources, removes the duplicates and links you to the company's own page.<br>
+<sub>Java 25 · Spring Boot 4 · Kafka · pgvector · MCP</sub>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>Java + distributed systems</h3>
-      Spring Boot, JVM internals, event-driven architecture, and backends designed for failure.
+      <a href="https://fincore.yourjavaguy.me"><img src="./assets/fincore.png" width="100%" alt="FinCore: see where the money goes. A journal with a debit of 500 and a credit of 500." /></a>
+      <br><br>
+      <b><a href="https://fincore.yourjavaguy.me">FinCore</a></b> is a practice bank. Follow a payment through its transactions, journals and failures. Demo logins are on the page.
+      <br><sub>Keycloak · OpenID Connect</sub>
     </td>
     <td width="50%" valign="top">
-      <h3>Applied AI</h3>
-      MCP, agents, RAG, semantic retrieval, local inference, and evaluation.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Fintech</h3>
-      Payments, wallets, ledgers, reconciliation, idempotency, and financial inclusion.
-    </td>
-    <td width="50%" valign="top">
-      <h3>Developer advocacy</h3>
-      Talks, videos, workshops, developer experience, and community.
+      <a href="https://hnd5wtzov6vcs.kimi.page/"><img src="./assets/v8.png" width="100%" alt="V8: a 3D engine you can take apart." /></a>
+      <br><br>
+      <b><a href="https://hnd5wtzov6vcs.kimi.page/">V8</a></b> is an interactive engine. Slow it down, see through it and watch all four strokes.
+      <br><sub>Three.js</sub>
     </td>
   </tr>
 </table>
 
-## Languages & tools
-
-**Languages:** Java · Python · SQL<br>
-**Backend & AI:** Spring Boot · Spring AI · MCP · PostgreSQL · pgvector<br>**Systems & delivery:** Kafka · RabbitMQ · Docker · AWS · Terraform · OpenTelemetry
-
-## Selected work
+## Read the code
 
 | Project | What it does |
 | --- | --- |
-| **[Kazi](https://github.com/Dancan254/kazi)** | MCP-enabled job search across ten sources, with local semantic retrieval and production deployment. |
-| **[Kirinuki](https://github.com/dashaun-ai/kirinuki)** | Resumable AI video pipeline with clip scoring, vertical rendering, review, and editing. |
-| **[Shenghua](https://github.com/Dancan254/shenghua)** | Model-agnostic agent skill for branded, animated, sound-designed videos. [Watch the demo](https://cdn.jsdelivr.net/gh/Dancan254/shenghua@v2.11.1/docs/demo.mp4). |
-| **[InvoiceFlow](https://github.com/proofcommit/invoiceflow)** | Idempotent invoice and payment workflows with a transactional outbox, RabbitMQ, and integration tests. |
-| **[Ship Club](https://github.com/Dancan254/ship-club)** | Evidence-first agent delivery with verified increments, independent review, and release gates. |
+| **[Java for Everyone](https://github.com/Dancan254/java-for-everyone)** | My free Java curriculum: 27 topics with guides, code and exercises. |
+| **[InvoiceFlow](https://github.com/proofcommit/invoiceflow)** | Invoicing that counts a payment once, even when the same payment reference arrives twice. |
+| **[Ship Club](https://github.com/Dancan254/ship-club)** | Give a coding agent an issue. Get back a branch with proof that it works. |
+| **[Shenghua](https://github.com/Dancan254/shenghua)** | Turns a voice note into an edited, animated video. [Watch the demo](https://cdn.jsdelivr.net/gh/Dancan254/shenghua@v2.11.1/docs/demo.mp4). |
+| **[Kirinuki](https://github.com/dashaun-ai/kirinuki)** | Finds the best moments in a long video and cuts them into vertical clips. |
+| **[Spring Boot Skills](https://github.com/Dancan254/spring-boot-skills)** | Teaches coding agents to build Spring Boot 4 backends properly. |
 
-## Build. Explain. Connect.
+**I work with** Java · Spring Boot · Spring AI · PostgreSQL · Kafka · RabbitMQ · Docker · AWS · Terraform
 
-**Build → share → listen → improve.**
+## Community
 
-- **Teach:** [YouTube](https://www.youtube.com/@your_javaguy), [Substack](https://yourjavaguy.substack.com), and the [Java for Everyone](https://github.com/Dancan254/java-for-everyone) curriculum.
-- **Speak:** *Building AI Applications with Spring AI and RAG* · *Jenkins Unchained*.
-- **Organize:** Kenya Java User Group co-organizer since 2023 · Java Connect KE organizer and speaker.
+- **Kenya Java User Group:** founding member. [Join us](https://kenyajug.org).
+- **Java Connect KE:** organizer and speaker.
+- **Kimi Ambassador.**
+- **Talks:** *Building AI Applications with Spring AI and RAG* and *Jenkins Unchained*.
 
-## Let’s collaborate
+## Work with me
 
-Open to developer advocacy, AI/Java/fintech projects, technical content, workshops, and speaking. [Email me](mailto:dancanian25@gmail.com).
+I run [ProofCommit](https://proofcommit.com), a consultancy for Java and Spring backends. For projects, workshops or a talk, [email me](mailto:dancanian25@gmail.com).
 
-<div align="center">
-  <br />
-  <sub>NAIROBI, KENYA · LEARN TODAY. TEACH TOMORROW.</sub>
-</div>
+<p align="center"><sub>Learn Today. Teach Tomorrow.</sub></p>
